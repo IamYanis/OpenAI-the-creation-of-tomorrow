@@ -1,0 +1,88 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Creation of Tomorrow • 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#34251d;background:#fcf4e5;text-align:center;font:19px Georgia,serif}header{height:100svh;min-height:510px;position:relative;background:url(fresco.png) center/cover}h1,h2{font-weight:400;margin:0;letter-spacing:-.05em}h1{font-size:min(6vw,10vh);padding-top:10vh}i{color:#7b361f}small,button{font:600 12px Arial;letter-spacing:.18em;text-transform:uppercase}footer{position:absolute;bottom:7%;width:100%}footer div{font-size:34px;letter-spacing:.28em;margin-bottom:16px}button{background:#392820;color:white;padding:18px 26px;cursor:pointer;border:1px solid #392820}button:hover{background:#813d24;color:white}main{max-width:970px;margin:auto;padding:35px 20px}h2{font-size:clamp(36px,5vw,66px);margin:24px auto}nav{display:flex;justify-content:space-between;align-items:center}nav button,.edit{background:transparent;color:inherit;border:0}article{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:32px auto}label{cursor:pointer;border:1px solid #9a8066;padding:22px 14px;line-height:1.35}label:has(:checked){background:#224d49;color:white}input{accent-color:#974a24;width:18px;height:18px;display:block;margin:0 auto 15px}textarea{display:block;width:100%;margin:12px auto 20px;background:#fff9ef;padding:15px;font:18px Georgia;border:1px solid #99795c}img{width:100%}blockquote{font-size:26px;font-style:italic;overflow-wrap:anywhere;white-space:pre-wrap}#poster{border:1px solid #af8d62;padding:16px;margin:20px auto}#poster h2{font-size:40px}#visions{line-height:1.7;color:#23514a}p{line-height:1.5}section{animation:appear .6s}@keyframes appear{from{opacity:0}to{opacity:1}}
+@media(max-aspect-ratio:1/1){header{background-size:auto 69%;background-repeat:no-repeat;mask-image:none}header:before{content:'';position:absolute;inset:0;background:linear-gradient(#fcf4e5 16%,transparent 34%,transparent 66%,#fcf4e5 84%)}h1{position:relative;font-size:10vw;padding:7vh 6% 0}footer{bottom:6%}article{grid-template-columns:1fr 1fr}label{font-size:16px;padding:13px 8px}small,button{letter-spacing:.1em}nav button{padding:10px}}
+@media print{nav,button{display:none}main{padding:0}img{max-height:42vh;object-fit:cover}blockquote{font-size:20px}}
+
+body{margin:auto}header{background-size:cover}
+.story{min-height:100svh;display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:left;background:#f8efdf}
+.story[hidden]{display:none}.panel{height:100%;min-height:100svh;position:relative;overflow:hidden}
+.panel img{position:absolute;height:100%;width:200%;object-fit:cover;left:0;object-position:25% center}
+#future img{left:-100%;object-position:75% center}
+.copy{padding:9%;max-width:680px;margin:auto}.copy p{font-size:clamp(18px,1.65vw,25px)}.copy small{color:#883c1e}
+.copy button{margin-top:16px}.back{display:block;background:none;padding:10px 0;color:inherit;border:none}
+#future{background:#183e3c;color:#fff4d8}#future small{color:#ffd595}#future .next{background:#faedd2;color:#163737}
+#future .panel{order:2}.back:hover{background:none;color:#b57741}
+#poster{overflow:hidden;background:#fff9ed}#visions{font-style:italic}#promise{width:100%}#river{width:100%;height:130px;object-fit:cover;object-position:50% 59%}
+@media(max-aspect-ratio:1/1){header{background-size:auto 69%}.story{display:block}.panel{min-height:0;height:44svh}.copy{padding:24px}.copy h2{margin:12px auto}.copy button{margin:5px 0}.copy p{margin:12px 0}article{margin:16px auto}}
+@media(prefers-reduced-motion:reduce),print{*,*:after{animation:none!important}}
+@media print{.touch img{max-height:none}#poster{margin:0}#poster h2{font-size:30px;margin:12px}#poster blockquote{margin:10px;font-size:17px}#visions{font-size:16px}}
+
+[hidden]{display:none!important}
+h1:focus,h2:focus{outline:none}
+header{background-position:49% 49%}
+header footer div{letter-spacing:.25em;text-indent:.25em}
+.panel img{width:200%;height:100%;object-fit:cover;object-position:50% 50%}
+#future img{object-position:center}
+.panel{isolation:isolate}
+.panel img{opacity:0}
+.panel:before{content:'';position:absolute;inset:0;background:url(river.webp) left center/200% auto no-repeat; background-size:max(200%,178svh) auto;background-position:calc(50% + max(50%,44.5svh)) center}
+.panel:before{background-position:left center;background-size:200% 100%}
+#future .panel:before{background-position:right center}
+.panel{container-type:size;min-width:0}
+.panel:before{width:max(100cqw,89cqh);left:50%;transform:translateX(-50%)}
+#future .panel{order:0}
+.copy>*{animation:rise .75s both}
+.copy p{animation-delay:.12s}
+.copy p+p{animation-delay:.21s}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+#future .panel:after{content:'';position:absolute;inset:0;margin:auto;width:max(100cqw,89cqh);left:50%;transform:translateX(-50%);background:url(river.webp) left center/200% 100%;animation:wipe 1.6s cubic-bezier(.65,0,.25,1) both}
+@keyframes wipe{from{clip-path:inset(0)}to{clip-path:inset(0 0 0 100%)}}
+.panel:before,#future .panel:after{height:max(100cqh,112.5cqw);top:50%;bottom:auto;transform:translate(-50%,-50%);margin:0}
+#poster{border:1px solid #bc9c69;outline:1px solid #c9ab7f;outline-offset:-8px;padding:clamp(18px,4vw,48px)}
+#poster h2{font-size:clamp(31px,5vw,58px);margin:16px 0 26px}
+.meeting{position:relative;background:url(fresco.png) center/cover}
+.meeting img{display:block;animation:appear 1.45s .35s both}
+.meeting:after{content:'';position:absolute;inset:0;background:radial-gradient(circle at 49% 49%,#fffde5,transparent 16%);animation:glow 2.4s both;opacity:0}
+@keyframes glow{50%{opacity:1}}
+#visions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 24px;padding:20px 0;border-bottom:1px solid #d6bd96;margin:0 0 18px;line-height:1.35}
+#visions span:before{content:'✦ ';color:#9e6727}
+blockquote{margin:12px auto;max-width:38ch;line-height:1.35;white-space:normal}
+#end button{margin:4px}
+#choose article label{display:flex;align-items:center;text-align:left;gap:12px;padding:18px 14px;transition:background .22s}
+input{margin:0;flex-shrink:0}
+#choose article label:hover{border-color:#224d49}
+#example{font:italic 17px Georgia;letter-spacing:0;text-transform:none;color:#78442c;background:none;border:none;padding:10px 0;text-decoration:underline;text-underline-offset:4px;display:block;margin:0 auto 12px}
+#choose h2{margin-bottom:10px}
+#choose p{margin:10px auto}
+#promise{margin-bottom:0}
+@media(max-width:600px){#choose article label{flex-direction:column;text-align:center;padding:11px 6px;font-size:16px}main{padding:16px 12px}#poster blockquote{font-size:21px}#visions{font-size:17px}#poster small{font-size:10px}#end button{padding:15px 10px}}
+@media(prefers-reduced-motion:reduce),print{.copy>*,.meeting img{animation:none!important}#future .panel:after{display:none}}
+@media print{@page{size:A4 portrait;margin:12mm}body{background:white}#end button,nav{display:none!important}#poster{padding:7mm;margin:0;break-inside:avoid}#poster h2{font-size:26pt;margin:4mm 0}#visions{font-size:12pt;padding:4mm 0;gap:2mm 5mm}#poster blockquote{max-width:none;font-size:15pt}#poster img{max-height:none}}
+</style>
+<header><h1>The Creation of <i>Tomorrow</i></h1><footer><div>2027</div><button onclick="show(3)">Enter the fresco &nbsp; →</button></footer></header>
+
+<section class="story" hidden><div class="panel"><img src="river.webp" alt="A mother and child watch a steam train above a smoky riverside town"></div>
+<div class="copy"><small>I &nbsp; / &nbsp; Inheritance · 1950s</small><h2>What we inherited</h2><p>On Sundays, Mum and I counted the carriages from this bend in the river. She said the bridge had brought the world to our doorstep.</p><p>On wash days, we rushed to bring in the sheets before the soot settled.</p><button class="next" onclick="show(4)">Visit 2050 →</button><button class="back" onclick="show(0)">← Cover</button></div></section>
+<section class="story" id="future" hidden><div class="panel"><img src="river.webp" alt="Children watching egrets under the same bridge beside an electric train"></div>
+<div class="copy"><small>II &nbsp; / &nbsp; A possible 2050</small><h2>What we imagine</h2><p>Gran used to count carriages here. My brother and I count egrets. Sometimes we lose track when a train goes by.</p><p>In 2027, Gran and her neighbours began testing the water. She still keeps the first jar on her kitchen shelf.</p><button class="next" onclick="show(1)">Return to 2027 →</button><button class="back" onclick="show(3)">← Inheritance</button></div></section>
+<main hidden><nav><button onclick="show(0)">← Cover</button><small>2027 &nbsp; / &nbsp; A shared future</small></nav>
+<section id="choose"><button class="back" onclick="show(4)">← A possible 2050</button><small>III &nbsp; / &nbsp; Choice</small><h2>What should we pass on?</h2><p>Imagine a child looking back from 2050. What would you like them to thank us for?<br>What’s your version of that first jar? Choose a hope and write down one thing you’ll do.</p>
+<form><article></article><small><label for="promise" style="border:0;padding:0">In 2027, I will…</label></small>
+<textarea id="promise" required maxlength="250" placeholder="help my neighbours turn a vacant lot into a garden"></textarea><button type="button" id="example" hidden>Use a suggested first step</button>
+<button>Create my vision board →</button><p role="alert"></p></form></section>
+<section id="end" hidden><div id="poster"><small>2027 &nbsp; ✦ &nbsp; A vision for humanity</small><h2>The Creation of <i>Tomorrow</i></h2><div class="meeting"><img src="meeting.webp" alt="The hands of yesterday and tomorrow meet in a point of gold"></div><p id="visions"></p><small>My part in it</small><blockquote></blockquote></div><button class="edit" onclick="show(1)">← Edit</button><button id="download">Download PNG</button><button class="edit" onclick="print()">Print / Save PDF</button></section></main>
+<script>
+const q=s=>document.querySelector(s),hopes=['Schools open to every child','Rivers clean enough to swim in','Care within reach of every family','Neighbours who welcome strangers','Technology that gives us time back','Cities where children can cycle safely'];
+q('article').innerHTML=hopes.map((h,i)=>'<label><input type="checkbox" value="'+i+'">'+h+'</label>').join('');
+function show(i){
+q('header').hidden=i!==0;q('main').hidden=![1,2].includes(i);
+document.querySelectorAll('section').forEach((el,k)=>el.hidden=[3,4,1,2][k]!==i);
+const title=q(i?'section:not([hidden]) h2':'h1');title.tabIndex=-1;title.focus({preventScroll:true});scrollTo(0,0)}
+
+q('form').onsubmit=e=>{e.preventDefault();let chosen=Array.from(document.querySelectorAll('input:checked'),x=>hopes[x.value]),p=q('textarea').value.replace(/\s+/g,' ').trim().replace(/^in 2027,? i will\b/i,'').trim();if(!chosen.length||!p){q('[role=alert]').textContent='Choose at least one hope and add your commitment.';return}q('[role=alert]').textContent='';q('#visions').replaceChildren(...chosen.map(h=>{let item=document.createElement('span');item.textContent=h;return item}));q('blockquote').textContent='In 2027, I will '+p.replace(/^in 2027,? i will /i,'');show(2)}
+const steps=['read with a child at the local library each Saturday.','join a river monitoring group and take my first water sample.','volunteer for a shift with a community transport service.','invite a new neighbour to dinner.','set aside one screen-free evening a week for my family.','map a safer route to school with families on my street.'];
+q('article').onchange=()=>{q('#example').hidden=!q('input:checked')||!!q('textarea').value.trim();q('[role=alert]').textContent=''};
+q('textarea').oninput=q('article').onchange;
+q('#example').onclick=()=>{q('textarea').value=steps[q('input:checked').value];q('#example').hidden=true;q('textarea').focus()};
+</script><script src="poster.js"></script></html>
