@@ -13,12 +13,12 @@ function full(){
 }
 el('#zoom').onclick=el('#expand').onclick=full
 const slides=[
- ['gallery/dawn.png','A new harbour dawns. Wind turbines join the cranes in the morning fog.'],
- ['gallery/art.webp','Open knowledge. In 2027, a library stays open for the people who finish work at six.','0% 0%'],
- ['gallery/art.webp','Restore nature. Children count the egrets at a bend in the river where their grandparents counted trains.','100% 0%'],
- ['gallery/art.webp','Share a table. Once a month, someone sets an extra place for a neighbour they haven’t met.','0% 100%'],
- ['gallery/art.webp','Make time for art. An empty shop becomes a studio anyone can use after dark.','100% 100%'],
- ['gallery/sunday.png','A Sunday by the river. Thousands of dots make a place we can share.'],
+ ['dawn.png','A new harbour dawns. Wind turbines join the cranes in the morning fog.'],
+ ['art.webp','Open knowledge. In 2027, a library stays open for the people who finish work at six.','0% 0%'],
+ ['art.webp','Restore nature. Children count the egrets at a bend in the river where their grandparents counted trains.','100% 0%'],
+ ['art.webp','Share a table. Once a month, someone sets an extra place for a neighbour they haven’t met.','0% 100%'],
+ ['art.webp','Make time for art. An empty shop becomes a studio anyone can use after dark.','100% 100%'],
+ ['sunday.png','A Sunday by the river. Thousands of dots make a place we can share.'],
  ['Creation-2027.jpg','The knight looks up. What will we choose to do with the world in our hands?']]
 function tour(){
  prepare('Tour');tools.innerHTML='<button id="prev">← Previous</button><button id="pause">Pause</button><button id="next">Next →</button>'
