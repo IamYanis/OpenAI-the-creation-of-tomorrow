@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Creation of Tomorrow · 2027</title><link rel="preload" href="hall2.jpg" as="image">
+<title>The Creation of Tomorrow · 2027</title><link rel="preload" href="hall2.jpg?version=student" as="image">
 <style>
 *{box-sizing:border-box}body{margin:0;color:#fffbef;background:#241d16;font:18px Georgia,serif;overflow:hidden}canvas#world,#still{position:fixed;inset:0;width:100%;height:100%;touch-action:none}#still{object-fit:cover}button,a{color:inherit;cursor:pointer;font:inherit}button{background:none;border:0;padding:13px 18px}button:hover,button:focus-visible,a:hover{color:#ffd591}button:focus-visible,a:focus-visible{outline:2px solid #e8aa55}small,.label,.gold,nav button,#go,#move,#help,#act{font:600 11px/1.5 Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}header,footer{position:fixed;left:0;right:0;display:flex;align-items:center;justify-content:space-between;pointer-events:none;gap:12px;padding:24px 4%;background:linear-gradient(#1b120dd9,transparent);padding-bottom:54px}header{top:0}header>* ,footer>*{pointer-events:auto}.name{font-size:clamp(20px,2.4vw,36px);letter-spacing:-.04em}.name i{color:#ffe2ae}#help,#move,#act,nav{background:#211b16e8;border:1px solid #cfa97299;border-radius:32px}footer{bottom:0;background:linear-gradient(transparent,#130f0ad9);padding:56px 4% 24px;flex-direction:column}nav{display:flex;padding:5px;max-width:100%;align-items:center}nav button{border-radius:24px;letter-spacing:.09em}nav .done{color:#f4cd82}nav .active,.gold{background:#f6da9f;color:#312113}.gold:hover,nav .active:hover{background:#fff0d0;color:#312113}.gold{border-radius:28px;padding:15px 25px}#message{text-align:center;text-shadow:0 1px 5px #000,0 1px 12px #000}#go{color:#ffe5b6;padding:10px 24px;border:1px solid #f3cb8b;border-radius:30px;background:#1f170df5}#move{display:none;position:fixed;bottom:156px;left:6%;width:92px;height:92px;touch-action:none}#move b{display:block;width:40px;height:40px;border-radius:40px;background:#efd198;pointer-events:none;margin:auto}dialog{border:1px solid #be995e;background:#fcf4e4;color:#312318;width:min(590px,94vw);padding:0;text-align:center;max-height:92dvh;overscroll-behavior:contain}dialog::backdrop{background:#16110cb8;backdrop-filter:blur(5px)}.content{padding:25px 6% 30px}.content small{color:#88452d}.content p{line-height:1.48;margin:14px auto 22px;max-width:39ch}h1{font-size:clamp(30px,5vw,47px);font-weight:400;line-height:1.04;letter-spacing:-.04em;margin:12px 0}.close{position:absolute;right:10px;top:10px;background:#241c16;color:white;font:22px Arial;width:38px;height:38px;padding:0;border-radius:50%}dialog img{width:100%;display:block}#detail{height:min(40svh,380px);object-fit:cover}dialog .gold{background:#35261a;color:#fff4da}dialog .gold:hover{background:#5b3e22;color:white}dialog a,dialog .plain{color:#795027;font-size:16px;text-decoration:underline;text-underline-offset:4px}dialog a:hover,dialog .plain:hover{color:#25190e}#board{max-height:66svh;object-fit:contain}#count{color:#fff2cf}#hint{font-size:15px;opacity:.92}#act{position:fixed;right:4%;top:100px}#act:disabled{opacity:.6} [hidden]{display:none!important}
 @media(pointer:coarse){#move{display:grid;place-items:center;padding:0;border-radius:50%}}
@@ -15,7 +15,7 @@ nav button:nth-child(6){order:-1}nav button:nth-child(7){order:6}
 .chat p{font-size:17px;margin:12px 0;line-height:1.45}
 .chat b{font:700 12px Arial;color:#87451f;text-transform:uppercase;letter-spacing:.07em;margin-right:5px}
 @media(max-width:800px){nav{width:min(96vw,540px);padding:3px;justify-content:space-between}nav button{min-width:0;font:600 clamp(8px,2.18vw,11px) Arial;padding:10px 3px;letter-spacing:0;text-transform:none}}
-#still{background:#251d16 url(hall2.jpg) center center/auto 100% no-repeat;overflow:hidden}
+#still{background:#251d16 url(hall2.jpg?version=student) center center/auto 100% no-repeat;overflow:hidden}
 #guardian{position:absolute;left:50%;top:80%;height:23%;transform:translate(-50%,-95%);pointer-events:none;filter:drop-shadow(0 5px 3px #24170c66)}
 #world[hidden],#move[hidden],#still[hidden]{display:none}
 #world{visibility:hidden}body.playing #world{visibility:visible}
@@ -24,10 +24,10 @@ nav button:nth-child(6){order:-1}nav button:nth-child(7){order:6}
 </style>
 <body>
 <div id="still"><img id="guardian" src="guardian.png" alt="Little knight"></div><canvas id="world" aria-label="Lead the little knight between Adam and God to the 2027 collage. Past on the left, future on the right."></canvas>
-<header><a class="name" href="board.html" style="text-decoration:none">View collage ↗</a><small id="count" aria-live="polite">0 / 12 · Fragments</small><button id="help">Guide</button></header>
+<header><a class="name" href="board.html?version=student" style="text-decoration:none">View collage ↗</a><small id="count" aria-live="polite">0 / 12 · Fragments</small><button id="help">Guide</button></header>
 <button disabled id="act">Guided walk</button>
 <button id="move" aria-label="Drag to walk"><b></b></button>
 <footer><span id="message" aria-live="polite">Loading the museum game…</span><button hidden id="go">Explore</button><nav aria-label="Museum destinations"></nav><span id="hint">WASD or arrows to walk · Drag to look · Tap the floor to move</span></footer>
 <dialog id="modal"><button class="close" aria-label="Close">×</button><div id="body"></div></dialog>
-<script src="game.js"></script>
+<script src="game.js?version=student"></script>
 </body></html>

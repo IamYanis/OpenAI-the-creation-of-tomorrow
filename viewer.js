@@ -19,7 +19,7 @@ const slides=[
  ['art.webp','Share a table. Once a month, someone sets an extra place for a neighbour they haven’t met.','0% 100%'],
  ['art.webp','Make time for art. An empty shop becomes a studio anyone can use after dark.','100% 100%'],
  ['sunday.png','A Sunday by the river. Thousands of dots make a place we can share.'],
- ['Creation-2027.jpg','The knight looks up. What will we choose to do with the world in our hands?']]
+ ['Creation-2027.jpg?version=student','The knight looks up. What will we choose to do with the world in our hands?']]
 function tour(){
  prepare('Tour');tools.innerHTML='<button id="prev">← Previous</button><button id="pause">Pause</button><button id="next">Next →</button>'
  let ms=0,prev=-1,last=performance.now(),paused=false
@@ -56,7 +56,7 @@ function puzzle(){
  order.forEach((v,i)=>{
  let b=grid.children[i]
  if(!b){
- b=document.createElement('button');grid.append(b);b.style.backgroundImage='url("Creation-2027.jpg")'
+ b=document.createElement('button');grid.append(b);b.style.backgroundImage='url("Creation-2027.jpg?version=student")'
  b.onpointerdown=e=>{if(peeking)return;drag=i;b.setPointerCapture(e.pointerId)}
  b.onpointercancel=()=>drag=-1
  b.onpointerup=e=>{let j=Array.from(grid.children).indexOf(document.elementFromPoint(e.clientX,e.clientY));if(drag>=0&&j>=0){if(j===drag)choose(j);else swap(drag,j)}drag=-1}
