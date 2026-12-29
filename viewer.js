@@ -15,11 +15,11 @@ el('#zoom').onclick=el('#expand').onclick=full
 const slides=[
  ['dawn.png','A new harbour dawns. Wind turbines join the cranes in the morning fog.'],
  ['art.webp','Open knowledge. In 2027, a library stays open for the people who finish work at six.','0% 0%'],
- ['art.webp','Restore nature. Children count the egrets at a bend in the river where their grandparents counted trains.','100% 0%'],
+ ['tide.webp','The night tide · Follow the foam into the stars above the village.'],
  ['art.webp','Share a table. Once a month, someone sets an extra place for a neighbour they haven’t met.','0% 100%'],
- ['art.webp','Make time for art. An empty shop becomes a studio anyone can use after dark.','100% 100%'],
+ ['power.webp','Pandemonium, 2027 · Who can switch off a city that runs itself?'],
  ['sunday.png','A Sunday by the river. Thousands of dots make a place we can share.'],
- ['Creation-2027.jpg?version=student','The knight looks up. What will we choose to do with the world in our hands?']]
+ ['Creation-2027.jpg?v=eclipse9','The knight looks up. What will we choose to do with the world in our hands?']]
 function tour(){
  prepare('Tour');tools.innerHTML='<button id="prev">← Previous</button><button id="pause">Pause</button><button id="next">Next →</button>'
  let ms=0,prev=-1,last=performance.now(),paused=false
@@ -56,7 +56,7 @@ function puzzle(){
  order.forEach((v,i)=>{
  let b=grid.children[i]
  if(!b){
- b=document.createElement('button');grid.append(b);b.style.backgroundImage='url("Creation-2027.jpg?version=student")'
+ b=document.createElement('button');grid.append(b);b.style.backgroundImage='url("Creation-2027.jpg?v=eclipse9")'
  b.onpointerdown=e=>{if(peeking)return;drag=i;b.setPointerCapture(e.pointerId)}
  b.onpointercancel=()=>drag=-1
  b.onpointerup=e=>{let j=Array.from(grid.children).indexOf(document.elementFromPoint(e.clientX,e.clientY));if(drag>=0&&j>=0){if(j===drag)choose(j);else swap(drag,j)}drag=-1}
